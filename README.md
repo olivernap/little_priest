@@ -1,5 +1,7 @@
 # INF1771 Desafio dos Drones com agente lógico (Prolog + Python)
 
+Nome do drone: Little Priest
+
 O agente segue a mesma estrutura do agente do Wumpus. O `agente.pl` cuida da memória, da inferência, da decisão e do planejamento por BFS. O `drone.py` conecta no servidor, repassa ao Prolog o status e as observações, envia a ação escolhida, mostra o log das ações no terminal e opcionalmente desenha o que o agente sabe do mapa.
 
 ```bash
